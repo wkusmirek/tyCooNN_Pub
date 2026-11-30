@@ -1,0 +1,29 @@
+
+# Deep learning
+tensorflow==2.10.1
+tensorflow-addons==0.18.0
+
+# Scientific Python
+numpy==1.23.5
+scipy==1.9.3
+pandas==1.5.3
+scikit-learn==1.2.2
+numba==0.56.4
+
+# FAST5 processing
+ont-fast5-api==4.1.3
+h5py==3.8.0
+
+# Data formats
+pyarrow==10.0.1
+
+# Bioinformatics
+biopython==1.79
+hmmlearn==0.2.8
+
+# Utilities
+click==8.1.3
+PyYAML==6.0
+matplotlib==3.7.1
+funcy==2.0
+psutil==5.9.8
