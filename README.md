@@ -15,7 +15,11 @@
      makeparquetEach
      train
      evaluate
-     
+
+docker run --rm -it -v /home/wiktor/trna:/home/wiktor/trna -w /home/wiktor/trna nanozoo/guppy_cpu:5.0.7-1--47b84be guppy_basecaller --config /opt/ont/guppy/data/rna_r9.4.1_70bps_hac.cfg -i /home/wiktor/trna/experiment20231107_ncm5U/20231107_1641_MN23029_FAW12249_d385fdb2/fast5 --fast5_out -s /home/wiktor/trna/experiment20231107_ncm5U/20231107_1641_MN23029_FAW12249_d385fdb2/fast5_by_guppy
+  
+docker run --rm -it -v /home/wiktor/tyCooNN_Pub:/home/wiktor/tyCooNN_Pub -v /home/wiktor/trna:/home/wiktor/trna -w /home/wiktor/tyCooNN_Pub wkusmirek/tyconn:latest makeParquetEach --tRNALabel ncm5U --indir /home/wiktor/trna/experiment20231107_ncm5U/20231107_1641_MN23029_FAW12249_d385fdb2/fast5_by_guppy --outpq ncm5U.parquet --takeCount 12000 --paramPath resource/settings.yaml
+
 ### 1.　makeparquet
   - Prepare training dataset for each tRNA,Read fast5, format (trimming of custom Adapter) and convert it to parquet file
      

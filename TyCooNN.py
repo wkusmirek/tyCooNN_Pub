@@ -15,12 +15,12 @@ def main():
 
 # Making parquet files for training for each tRNA
 @cmd.command(name='makeParquetEach')
-@click.option('-l', '--tRNAlabel')
-@click.option('-i', '--indir')
-@click.option('-o', '--outpq')
-@click.option('-c', '--takeCount',default=12000)
-@click.option('-s','--outstat')
-@click.option('-p', '--paramPath',default='settings.yaml')
+@click.option('-l', '--tRNALabel', 'tRNALabel')
+@click.option('-i', '--indir', 'indir')
+@click.option('-o', '--outpq', 'outpq')
+@click.option('-c', '--takeCount', 'takeCount', default=12000)
+@click.option('-s','--outstat', 'outstat')
+@click.option('-p', '--paramPath', 'paramPath', default='settings.yaml')
 def makeParquetEach(paramPath, tRNALabel, indir, outpq, outstat, takeCount):
 
     mkpq.genaratePqForTraining(paramPath, tRNALabel, indir, outpq, outstat, takeCount)
